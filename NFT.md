@@ -1,2 +1,3 @@
-# NFT
-NFTs have 
+
+
+# Functionality
