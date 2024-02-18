@@ -1,4 +1,4 @@
-The recent boom in of digital art traded as NFTs created an entirely new type of market for the artists. The vast majority of digital art NFT trades are dominated by only a few marketplaces at the time of this writing (e.g. [OpenSea](https://opensea.io/)), radically splitting the digital art with an ownership tracked in the blockchain world from the rest of the art created, published or presented by the rest of the art community.
+The recent boom of digital art traded as NFTs created an entirely new type of market for the artists. The vast majority of digital art NFT trades are dominated by only a few marketplaces at the time of this writing (e.g. [OpenSea](https://opensea.io/)), radically splitting the digital art with an ownership tracked in the blockchain world from the rest of the art created, published or presented by the rest of the art community.
 
 Some of the overarching goals of this project in the blockchain/NFT domain is to unify an environment, in which it would be possible to combine an artist's non-web3 collection with a web3 NFT collection in a way that would at the first look be seamless for both the artist and the digital gallery visitor. 
 
