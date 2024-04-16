@@ -1,56 +1,46 @@
+# Welcome to E.V.A. Gallery
 
-Welcome to the E.V.A. Gallery (European Visual Arts - The Virtual Space for Arts)
-
-
-Where galleries, artists and audiences meet in the digital world to showcase and enjoy the best of the art.
+Where galleries, artists, and audiences converge in the digital realm to experience the finest in art.
 
 ## Project
 ### Why
-The project's main objective is to develop a new platform for searching, finding, presenting and supporting European visual art in virtual space for a wide variety of audiences from creators to gallerists and consumers. Our vision proposes long-term sustainability and a considerable potential for further development and utilization of cutting-edge technologies such as Al, virtual reality,
-and blockchain.
+The primary goal of the project is to create a new platform for exploring, presenting, and supporting European visual art in virtual space. Our vision emphasizes sustainability and leverages cutting-edge technologies like AI, virtual reality, and blockchain for long-term development.
 
 ### Audience
-The main focus and target groups for the project are European visual artists, creators, galleries, collectors, curators, visitors, art lovers.
-Main focus and topic: European visual art: fine arts, photography, street art, video, etc.
+The project caters to European visual artists, creators, galleries, collectors, curators, visitors, and art enthusiasts. Main focus: European visual art encompassing fine arts, photography, street art, video, etc.
 
+### Innovations
 
-## Prototype (PHASE 1)
-- web interface with NFT art integration and 3D spatial planner for creators
-- web-based browsing interface for visitors - desktop-only
-- Al-based recommendation engine based on preferences
+#### NFT Integration for Gallery Presentation
 
-### Implementation flows
-The prototype will be able to accommodate 3 general flows of basic functionality.
+The rise of digital art traded as NFTs has created a new market landscape, dominated by a few platforms like [OpenSea](https://opensea.io/). This project aims to bridge the gap between web3 NFT collections and traditional art, ensuring a seamless experience for both artists and digital gallery visitors.
+
+#### AI Integration for Art Recognition and Browsing
+
+The integration of advanced AI technology now facilitates the incorporation of smart tools capable of recognizing and categorizing art pieces. These tools significantly enhance the user experience by seamlessly navigating through extensive artistic collections and galleries. Users benefit from additional guidance and suggestions provided by the AI, streamlining the exploration process and enriching their interaction with art.
+
+## Referential implementation overview
+Referential implementation integrates the minimum basic functionality of the virtual gallery environment.
+
+### User Functionality Flows
+The prototype accommodates the general functionality flows based on the user type and further decomposed in the [requirements](Requirements.md) section:
 
 #### Visitors
-Visitors will have at their disposal an easy, modern access to browsing the art, collections, galleries and artists in a simple, user-friendly and fully integrated way. The basic prototype assumes low overhead and easy to navigate browser based experience with functionality strongly accentuating the art and its presentation. In the initial prototype all galleries are assumed to be public, opening a wide variety of different types of European art to anybody with an internet connection.
+- User-friendly experience emphasizing art presentation
+- Public access to a diverse range of European art
+- AI virtual assistant for discovering new art and staying updated on favorite artists and genres
 
 #### Artists
-The artists will be able to create their own 3D virtual space and present their art (portfolio or a new
-exhibition) similar to how they would in a classical gallery, but without the necessity of a physical space and its geographic
-limitations, thus widening the audience reach and reducing the financial costs.
-
-The main innovation consists of the user-friendly utilization of blockchain technology to include (and mint) the NFT digital art and a virtual presentation platform.
-
-In the later stages of the project, the platform could be extended with a market for art trade with minimal operational costs attached.
-
+- Assembling of 3D virtual spaces for showcasing the art
+- Utilization of blockchain technology for NFT digital art inclusion
 
 #### Galleries
-The gallery can create its 3D digital twin, that can reflect exactly the real blueprint of the gallery, or
-create an entirely new digital space for its exhibitions of digital art. The future will bring a huge
-development of new forms of digital and visual art and their presentation. The galleries will need a set
-of easy-to-use tools to support this digital transformation.
+- Creation of 3D digital twins or entirely new digital spaces for exhibitions
+- Initial partnership with 1 main gallery in each member state, totaling 27 galleries initially
 
-The virtual space planner tool designed and used for this project might as well be utilized while planning classical indoor exhibitions in the gallery. The project's initial goal is to start with 1 main gallery as a partner in all member states - 27 galleries total in the beginning. The possibility to join will be open to all European galleries.
+## Post-referential implementation
+Completion of the referential implementation allows further specialization and extension not part of the original project.
 
-
-## Post-prototype
-APP - a state-of-the-art app that allows you to easily use the full functionality of the E.V.A. Gallery on a
-wide variety of mobile devices.
-
-VR- virtual reality, with VR devices the visitors will be able to visit every exhibition, look at the desired
-art from a close distance, and experience the pieces in physical-like environments.
-
-Al - virtual assistant able to assist the users with the discovery of new art pieces and creators
-and stay informed about the latest additions of their favorite artists and genres, based on previous
-interactions and selected fields of interest.
+Some interesting venues envisioned include:
+- Mobile app for comprehensive access to E.V.A. Gallery
+- Virtual reality for immersive exhibition experiences
